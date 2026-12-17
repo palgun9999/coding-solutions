@@ -55,8 +55,8 @@ Could you solve this problem in less than O(n) complexity?
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 8 MB (beats 43.45%)  
-**Submitted:** 2026-12-17T04:30:35.282Z  
+**Memory:** 7.8 MB (beats 84.30%)  
+**Submitted:** 2026-12-17T08:29:12.488Z  
 
 ```cpp
 class Solution {
@@ -72,6 +72,7 @@ public:
                 if(k==0)
                 {
                     res=i;
+                    break;
                 }
             }
         }    
