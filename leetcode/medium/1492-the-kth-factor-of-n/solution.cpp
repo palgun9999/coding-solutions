@@ -11,6 +11,7 @@ public:
                 if(k==0)
                 {
                     res=i;
+                    break;
                 }
             }
         }    
