@@ -41,7 +41,7 @@ Explanation: The common factors of 25 and 30 are 1, 5.
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
 **Memory:** 7.9 MB (beats 44.86%)  
-**Submitted:** 2026-12-17T02:19:07.143Z  
+**Submitted:** 2026-12-17T02:21:21.066Z  
 
 ```cpp
 class Solution {
@@ -49,7 +49,7 @@ public:
     int commonFactors(int a, int b)
     {
         int res=0;
-        int maxe=max(a,b);
+        int maxe=min(a,b);
         for(int i=1;i<=maxe;i++)
         {
             if(a%i==0 && b%i==0)
