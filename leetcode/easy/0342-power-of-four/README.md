@@ -50,8 +50,8 @@ Output: true
 
 **Language:** C++  
 **Runtime:** 0 ms  
-**Memory:** 7.9 MB  
-**Submitted:** 2026-12-19T05:33:15.184Z  
+**Memory:** 7.6 MB  
+**Submitted:** 2026-12-19T05:43:53.007Z  
 
 ```cpp
 bool powt(long num)
@@ -71,7 +71,11 @@ class Solution {
 public:
     bool isPowerOfFour(int n)
     {
-        long rootv=sqrt(n);
+        if(n<4)
+        {
+            return false;
+        }
+        long long rootv=sqrt(n);
         return powt(n) && powt(rootv);
     }
 };
