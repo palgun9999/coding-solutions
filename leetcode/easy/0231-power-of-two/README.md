@@ -52,8 +52,8 @@ Output: false
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 7.7 MB (beats 89.52%)  
-**Submitted:** 2026-12-18T01:22:07.729Z  
+**Memory:** 7.9 MB (beats 37.98%)  
+**Submitted:** 2026-12-19T05:25:54.279Z  
 
 ```cpp
 class Solution {
