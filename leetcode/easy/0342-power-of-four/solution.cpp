@@ -15,7 +15,11 @@ class Solution {
 public:
     bool isPowerOfFour(int n)
     {
-        long rootv=sqrt(n);
+        if(n<4)
+        {
+            return false;
+        }
+        long long rootv=sqrt(n);
         return powt(n) && powt(rootv);
     }
 };
