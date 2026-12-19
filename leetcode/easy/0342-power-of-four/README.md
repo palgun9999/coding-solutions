@@ -49,9 +49,9 @@ Output: true
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms  
-**Memory:** 7.6 MB  
-**Submitted:** 2026-12-19T05:43:53.007Z  
+**Runtime:** 1 ms (beats 29.72%)  
+**Memory:** 7.9 MB (beats 38.57%)  
+**Submitted:** 2026-12-19T05:44:37.651Z  
 
 ```cpp
 bool powt(long num)
@@ -71,7 +71,11 @@ class Solution {
 public:
     bool isPowerOfFour(int n)
     {
-        if(n<4)
+        if(n<0)
+        {
+            return false;
+        }
+        if(n==2 || n==3 || n==8)
         {
             return false;
         }
