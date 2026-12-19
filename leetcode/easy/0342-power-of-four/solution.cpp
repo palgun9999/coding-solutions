@@ -1,4 +1,4 @@
-bool powt(int num)
+bool powt(long num)
 {
     int c=0;
     while(num>0)
@@ -15,7 +15,7 @@ class Solution {
 public:
     bool isPowerOfFour(int n)
     {
-        int rootv=sqrt(n);
+        long rootv=sqrt(n);
         return powt(n) && powt(rootv);
     }
 };
