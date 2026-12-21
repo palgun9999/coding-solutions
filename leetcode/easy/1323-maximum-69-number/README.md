@@ -55,8 +55,8 @@ Explanation: It is better not to apply any change.
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 7.7 MB (beats 99.50%)  
-**Submitted:** 2026-12-21T08:00:11.950Z  
+**Memory:** 7.9 MB (beats 51.72%)  
+**Submitted:** 2026-12-21T08:01:17.840Z  
 
 ```cpp
 int bitc(int num)
@@ -93,7 +93,6 @@ class Solution {
 public:
     int maximum69Number (int num)
     {
-        int temp=num;
         int rev=revn(num);
         int res=bitc(rev);
         return res;    
