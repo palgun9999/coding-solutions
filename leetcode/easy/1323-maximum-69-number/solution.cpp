@@ -32,7 +32,6 @@ class Solution {
 public:
     int maximum69Number (int num)
     {
-        int temp=num;
         int rev=revn(num);
         int res=bitc(rev);
         return res;    
