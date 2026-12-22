@@ -50,8 +50,8 @@ As all the sides are of different lengths, it will form a scalene triangle.
 
 **Language:** C++  
 **Runtime:** 0 ms  
-**Memory:** 8.2 MB  
-**Submitted:** 2026-12-22T04:19:30.911Z  
+**Memory:** 8.4 MB  
+**Submitted:** 2026-12-22T04:20:33.377Z  
 
 ```cpp
 class Solution {
@@ -60,7 +60,7 @@ public:
     {
         int r=nums[0];
         string res="";
-        if(nums[0]+nums[1]>nums[2])
+        if(nums[0]+nums[1]>nums[2] && nums[1]+nums[2]>nums[0] && nums[0]+nums[2]>nums[1])
         {
             if(r==nums[1] && r==nums[2])
             {
