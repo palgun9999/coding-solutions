@@ -4,7 +4,7 @@ public:
     {
         int r=nums[0];
         string res="";
-        if(nums[0]+nums[1]>nums[2])
+        if(nums[0]+nums[1]>nums[2] && nums[1]+nums[2]>nums[0] && nums[0]+nums[2]>nums[1])
         {
             if(r==nums[1] && r==nums[2])
             {
