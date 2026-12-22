@@ -4,17 +4,20 @@ public:
     {
         int r=nums[0];
         string res="";
-        if(r==nums[1] && r==nums[2])
+        if(nums[0]+nums[1]>nums[2])
         {
-            res="equilateral";
-        }
-        else if(r==nums[1] || r==nums[2])
-        {
-            res="isosceles";
-        }
-        else if(r!=nums[1] && nums[1]!=nums[2])
-        {
-            res="scalene";
+            if(r==nums[1] && r==nums[2])
+            {
+                res="equilateral";
+            }
+            else if(r==nums[1] || r==nums[2])
+            {
+                res="isosceles";
+            }
+            else
+            {
+                res="scalene";
+            }
         }
         else
         {
