@@ -12,9 +12,13 @@ public:
         {
             res="isosceles";
         }
-        else
+        else if(r!=nums[1] && nums[1]!=nums[2])
         {
             res="scalene";
+        }
+        else
+        {
+            res="none";
         }
         return res;
     }
