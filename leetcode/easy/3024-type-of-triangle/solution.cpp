@@ -10,7 +10,7 @@ public:
             {
                 res="equilateral";
             }
-            else if(r==nums[1] || r==nums[2])
+            else if(r==nums[1] || r==nums[2] || nums[1]==nums[2])
             {
                 res="isosceles";
             }
