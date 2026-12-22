@@ -51,7 +51,7 @@ As all the sides are of different lengths, it will form a scalene triangle.
 **Language:** C++  
 **Runtime:** 0 ms  
 **Memory:** 8 MB  
-**Submitted:** 2026-12-22T04:14:35.118Z  
+**Submitted:** 2026-12-22T04:15:17.552Z  
 
 ```cpp
 class Solution {
@@ -68,9 +68,13 @@ public:
         {
             res="isosceles";
         }
-        else
+        else if(r!=nums[1] && nums[1]!=nums[2])
         {
             res="scalene";
+        }
+        else
+        {
+            res="none";
         }
         return res;
     }
