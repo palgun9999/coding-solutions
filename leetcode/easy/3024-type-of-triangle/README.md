@@ -49,9 +49,9 @@ As all the sides are of different lengths, it will form a scalene triangle.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms  
-**Memory:** 8.4 MB  
-**Submitted:** 2026-12-22T04:20:33.377Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 22.4 MB (beats 99.89%)  
+**Submitted:** 2026-12-22T04:20:39.470Z  
 
 ```cpp
 class Solution {
@@ -66,7 +66,7 @@ public:
             {
                 res="equilateral";
             }
-            else if(r==nums[1] || r==nums[2])
+            else if(r==nums[1] || r==nums[2] || nums[1]==nums[2])
             {
                 res="isosceles";
             }
