@@ -50,8 +50,8 @@ As all the sides are of different lengths, it will form a scalene triangle.
 
 **Language:** C++  
 **Runtime:** 0 ms  
-**Memory:** 8 MB  
-**Submitted:** 2026-12-22T04:15:17.552Z  
+**Memory:** 8.2 MB  
+**Submitted:** 2026-12-22T04:19:30.911Z  
 
 ```cpp
 class Solution {
@@ -60,17 +60,20 @@ public:
     {
         int r=nums[0];
         string res="";
-        if(r==nums[1] && r==nums[2])
+        if(nums[0]+nums[1]>nums[2])
         {
-            res="equilateral";
-        }
-        else if(r==nums[1] || r==nums[2])
-        {
-            res="isosceles";
-        }
-        else if(r!=nums[1] && nums[1]!=nums[2])
-        {
-            res="scalene";
+            if(r==nums[1] && r==nums[2])
+            {
+                res="equilateral";
+            }
+            else if(r==nums[1] || r==nums[2])
+            {
+                res="isosceles";
+            }
+            else
+            {
+                res="scalene";
+            }
         }
         else
         {
