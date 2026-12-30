@@ -52,8 +52,8 @@ It contains 1 only on index 1.
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 9.5 MB (beats 28.12%)  
-**Submitted:** 2026-12-30T15:07:22.107Z  
+**Memory:** 9.4 MB (beats 28.12%)  
+**Submitted:** 2026-12-30T15:11:32.555Z  
 
 ```cpp
 class Solution {
@@ -65,8 +65,7 @@ public:
         int i=0;
         while(n>0)
         {
-            i++;
-            if(i%2==1)
+            if(i%2==0)
             {
                 if((n&1)==1)
                 {
@@ -80,7 +79,7 @@ public:
                     od++;
                 }
             }
-            
+            i++;
             n>>=1;
         }    
         res.push_back(ev);
